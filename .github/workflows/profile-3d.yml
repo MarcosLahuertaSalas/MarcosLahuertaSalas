@@ -1,0 +1,48 @@
+name: Generate 3D Contribution Skyline & Snake
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-3d.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate 3D Isometric Contribution Skyline
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Generate Dark-Studio Contribution Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#38BDF8&color_dots=#0E1117,#162032,#1E3A5F,#2563EB,#38BDF8
+
+      - name: Prepare output artifact directory
+        run: |
+          mkdir -p output_dir/profile-3d-contrib output_dir/dist
+          cp -r profile-3d-contrib/* output_dir/profile-3d-contrib/
+          cp -r dist/* output_dir/dist/
+
+      - name: Publish generated SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: output_dir
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
