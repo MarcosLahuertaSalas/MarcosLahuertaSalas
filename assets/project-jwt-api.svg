@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 230" width="580" height="230" role="img" aria-label="Restaurant JWT and Layered APIs">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F141F"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07090D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace; }
+  </style>
+  <rect width="580" height="230" rx="16" fill="url(#bg4)" stroke="#1E2430" stroke-width="1.5"/>
+  <rect width="580" height="230" rx="16" fill="url(#glow4)"/>
+  <text x="28" y="38" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#38BDF8">04 / SECURITY &amp; REST APIS</text>
+  <text x="552" y="38" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">EXPLORE ↗</text>
+  <text x="28" y="80" class="sans" font-size="26" font-weight="700" fill="#F5F5F7">Restaurant JWT API</text>
+  <text x="28" y="110" class="sans" font-size="13.5" fill="#CBD5E1">Layered RESTful backend with JWT Bearer authentication, role</text>
+  <text x="28" y="130" class="sans" font-size="13.5" fill="#94A3B8">security, repository pattern &amp; Dockerized MySQL persistence.</text>
+  <g transform="translate(28, 168)">
+    <rect x="0" y="0" width="76" height="26" rx="13" fill="#0B1120" stroke="#253552"/>
+    <text x="38" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#38BDF8">C# .NET</text>
+    <rect x="84" y="0" width="82" height="26" rx="13" fill="#0B1120" stroke="#1E293B"/>
+    <text x="125" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#E2E8F0">JWT Auth</text>
+    <rect x="174" y="0" width="76" height="26" rx="13" fill="#0B1120" stroke="#1E293B"/>
+    <text x="212" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#E2E8F0">EF Core</text>
+    <rect x="258" y="0" width="72" height="26" rx="13" fill="#0B1120" stroke="#1E293B"/>
+    <text x="294" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#E2E8F0">Docker</text>
+    <rect x="338" y="0" width="66" height="26" rx="13" fill="#0B1120" stroke="#1E293B"/>
+    <text x="371" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#E2E8F0">MySQL</text>
+  </g>
+</svg>
