@@ -27,9 +27,9 @@
     <text x="132" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#E2E8F0">CQRS / MediatR</text>
     <rect x="188" y="0" width="78" height="26" rx="13" fill="#0B1120" stroke="#1E293B"/>
     <text x="227" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#E2E8F0">React 19</text>
-    <rect x="274" y="0" width="76" height="26" rx="13" fill="#0B1120" stroke="#1E293B"/>
-    <text x="312" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#38BDF8">Three.js</text>
-    <rect x="358" y="0" width="72" height="26" rx="13" fill="#0B1120" stroke="#1E293B"/>
-    <text x="394" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#E2E8F0">Docker</text>
+    <rect x="274" y="0" width="90" height="26" rx="13" fill="#0B1120" stroke="#1E293B"/>
+    <text x="319" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#E2E8F0">TypeScript</text>
+    <rect x="372" y="0" width="72" height="26" rx="13" fill="#0B1120" stroke="#1E293B"/>
+    <text x="408" y="17" text-anchor="middle" class="mono" font-size="10.5" fill="#E2E8F0">Docker</text>
   </g>
 </svg>
