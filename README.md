@@ -12,7 +12,7 @@
   <a href="https://github.com/MarcosLahuertaSalas?tab=stars">
     <img src="https://img.shields.io/badge/CURATED_LISTS-AI%20%E2%80%A2%20CLOUD%20%E2%80%A2%20SELF--HOSTED-0E1118?style=for-the-badge&logo=github&logoColor=F59E0B&labelColor=06070A" alt="Curated Star Lists" />
   </a>
-  <img src="https://img.shields.io/badge/3D_PORTFOLIO-IN_PRODUCTION-0E1118?style=for-the-badge&logo=threedotjs&logoColor=38BDF8&labelColor=06070A" alt="3D Portfolio In Production" />
+  <img src="https://img.shields.io/badge/SPECIALTY-AI_%E2%80%A2_MULTI--AGENTS_%E2%80%A2_AWS-0E1118?style=for-the-badge&logo=amazonaws&logoColor=38BDF8&labelColor=06070A" alt="AI, Multi-Agents & AWS" />
 </p>
 
 <br />
@@ -22,19 +22,19 @@
     <td width="50%" valign="top">
       <h3><code>EN</code> — About</h3>
       <p>
-        I am <strong>Marcos Lahuerta</strong>, a <strong>Full Stack Developer</strong> bridging solid backend engineering in <strong>.NET / C#</strong> (Clean Architecture, CQRS, JWT, Docker) with refined, interactive frontends in <strong>Vue, React, TypeScript &amp; Three.js</strong>.
+        I am <strong>Marcos Lahuerta</strong>, a <strong>Full Stack Developer</strong> specialized in <strong>AI, Multi-Agent Systems, Intelligent Automations &amp; AWS</strong>, combining scalable backends in <strong>C# / .NET</strong> (Clean Architecture, CQRS, JWT) with modern <strong>Vue, React &amp; TypeScript</strong> interfaces.
       </p>
       <p>
-        Currently building <strong>ChefCopilot</strong> and crafting an interactive 3D studio portfolio. Open to Full Stack opportunities.
+        Currently engineering <strong>ChefCopilot</strong> and building autonomous multi-agent workflows. Open to Full Stack &amp; AI Engineering opportunities.
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><code>ES</code> — Sobre mí</h3>
       <p>
-        Soy <strong>Marcos Lahuerta</strong>, <strong>Desarrollador Full Stack</strong> especializado en unir arquitectura backend sólida en <strong>.NET / C#</strong> (Clean Architecture, CQRS, JWT, Docker) con interfaces modernas e interactivas en <strong>Vue, React, TypeScript y Three.js</strong>.
+        Soy <strong>Marcos Lahuerta</strong>, <strong>Desarrollador Full Stack</strong> especializado en <strong>IA, Sistemas Multiagente, Automatizaciones y AWS</strong>, combinando arquitecturas backend sólidas en <strong>C# / .NET</strong> (Clean Architecture, CQRS, JWT) con interfaces modernas en <strong>Vue, React y TypeScript</strong>.
       </p>
       <p>
-        Actualmente desarrollando <strong>ChefCopilot</strong> y diseñando mi portfolio web interactivo en 3D. Abierto a nuevos retos Full Stack.
+        Actualmente desarrollando <strong>ChefCopilot</strong> y flujos de automatización inteligente con agentes. Abierto a oportunidades Full Stack e IA.
       </p>
     </td>
   </tr>
@@ -82,7 +82,7 @@
 
 <p align="center">
   <sub>
-    <strong>Marcos Lahuerta</strong> · Full Stack Developer (.NET / C# • Vue • React • TypeScript • 3D Web)
+    <strong>Marcos Lahuerta</strong> · Full Stack Developer — AI • Multi-Agents • Automations • AWS • C# / .NET • Vue • React
     <br />
     <a href="https://www.linkedin.com/in/marcos-lahuerta-salas">LinkedIn</a> · <a href="mailto:marcoslahuerta05@gmail.com">marcoslahuerta05@gmail.com</a> · <a href="https://github.com/MarcosLahuertaSalas?tab=stars">Curated Star Lists</a>
   </sub>
