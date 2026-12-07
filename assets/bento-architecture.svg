@@ -91,30 +91,35 @@
     <text x="210" y="184" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">TypeScript</text>
   </g>
 
-  <!-- Card 3: Creative 3D & Motion -->
+  <!-- Card 3: AI & Multi-Agents -->
   <g transform="translate(608, 76)">
     <rect width="268" height="232" rx="14" fill="url(#cardBg)" stroke="#1E2430" stroke-width="1.2"/>
     <rect x="40" y="0" width="188" height="1.5" fill="url(#topHighlight)"/>
-    <!-- Animated Wireframe Sphere Icon -->
+    <!-- Animated Multi-Agent Neural Graph Icon -->
     <g class="bob" transform="translate(22, 22)">
-      <circle cx="18" cy="19" r="15" fill="#38BDF8" fill-opacity="0.1" stroke="#38BDF8" stroke-width="1.2"/>
-      <ellipse cx="18" cy="19" rx="15" ry="6" fill="none" stroke="#60A5FA" stroke-width="1" class="pulse"/>
-      <ellipse cx="18" cy="19" rx="6" ry="15" fill="none" stroke="#60A5FA" stroke-width="1" class="pulse"/>
+      <line x1="18" y1="19" x2="6" y2="8" stroke="#60A5FA" stroke-width="1.2" opacity="0.8"/>
+      <line x1="18" y1="19" x2="30" y2="8" stroke="#60A5FA" stroke-width="1.2" opacity="0.8"/>
+      <line x1="18" y1="19" x2="18" y2="33" stroke="#60A5FA" stroke-width="1.2" opacity="0.8"/>
+      <line x1="6" y1="8" x2="30" y2="8" stroke="#38BDF8" stroke-width="0.9" stroke-dasharray="2 2" opacity="0.6"/>
+      <circle cx="18" cy="19" r="5" fill="#38BDF8" fill-opacity="0.3" stroke="#38BDF8" stroke-width="1.3"/>
+      <circle cx="6" cy="8" r="3.5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2" class="pulse"/>
+      <circle cx="30" cy="8" r="3.5" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2" class="pulse"/>
+      <circle cx="18" cy="33" r="3.5" fill="#0F172A" stroke="#60A5FA" stroke-width="1.2" class="pulse"/>
     </g>
-    <text x="72" y="38" class="mono" font-size="10" letter-spacing="1.4" fill="#64748B">03 / 3D &amp; MOTION</text>
-    <text x="72" y="56" class="sans" font-size="17" font-weight="700" fill="#F5F5F7">WebGL &amp; GSAP</text>
-    <text x="22" y="96" class="sans" font-size="12.5" fill="#94A3B8">Interactive 3D Scenes &amp; Lighting</text>
-    <text x="22" y="116" class="sans" font-size="12.5" fill="#94A3B8">Three.js • React Three Fiber • Drei</text>
-    <text x="22" y="136" class="sans" font-size="12.5" fill="#94A3B8">GSAP Scroll • Framer Motion • OGL</text>
-    <rect x="22" y="168" width="76" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
-    <text x="60" y="184" text-anchor="middle" class="mono" font-size="10" fill="#38BDF8">Three.js</text>
-    <rect x="106" y="168" width="58" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
-    <text x="135" y="184" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">GSAP</text>
-    <rect x="172" y="168" width="74" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
-    <text x="209" y="184" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">Shaders</text>
+    <text x="72" y="38" class="mono" font-size="10" letter-spacing="1.4" fill="#64748B">03 / AI &amp; AUTOMATION</text>
+    <text x="72" y="56" class="sans" font-size="17" font-weight="700" fill="#F5F5F7">AI &amp; Multi-Agents</text>
+    <text x="22" y="96" class="sans" font-size="12.5" fill="#94A3B8">Multi-Agent Orchestration &amp; Flows</text>
+    <text x="22" y="116" class="sans" font-size="12.5" fill="#94A3B8">LLM Integrations • RAG • Tooling</text>
+    <text x="22" y="136" class="sans" font-size="12.5" fill="#94A3B8">End-to-End Process Automations</text>
+    <rect x="22" y="168" width="94" height="24" rx="12" fill="#0A0F1A" stroke="#253552"/>
+    <text x="69" y="184" text-anchor="middle" class="mono" font-size="10" fill="#38BDF8">Multi-Agents</text>
+    <rect x="122" y="168" width="52" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
+    <text x="148" y="184" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">LLMs</text>
+    <rect x="180" y="168" width="68" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
+    <text x="214" y="184" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">Automate</text>
   </g>
 
-  <!-- Card 4: Data & Cloud Infra -->
+  <!-- Card 4: Cloud & Data Infra -->
   <g transform="translate(894, 76)">
     <rect width="268" height="232" rx="14" fill="url(#cardBg)" stroke="#1E2430" stroke-width="1.2"/>
     <rect x="40" y="0" width="188" height="1.5" fill="url(#topHighlight)"/>
@@ -126,16 +131,16 @@
       <circle cx="9" cy="8.5" r="1.5" fill="#38BDF8" class="pulse"/>
       <circle cx="9" cy="20.5" r="1.5" fill="#F59E0B" class="pulse"/>
     </g>
-    <text x="72" y="38" class="mono" font-size="10" letter-spacing="1.4" fill="#64748B">04 / DATA &amp; OPS</text>
-    <text x="72" y="56" class="sans" font-size="17" font-weight="700" fill="#F5F5F7">Docker, K8s &amp; SQL</text>
-    <text x="22" y="96" class="sans" font-size="12.5" fill="#94A3B8">Entity Framework Core • MySQL 8</text>
-    <text x="22" y="116" class="sans" font-size="12.5" fill="#94A3B8">Docker Compose • Kubernetes YAML</text>
-    <text x="22" y="136" class="sans" font-size="12.5" fill="#94A3B8">GitHub Actions • Linux • Python</text>
-    <rect x="22" y="168" width="68" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
-    <text x="56" y="184" text-anchor="middle" class="mono" font-size="10" fill="#38BDF8">Docker</text>
-    <rect x="98" y="168" width="66" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
-    <text x="131" y="184" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">MySQL</text>
-    <rect x="172" y="168" width="74" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
-    <text x="209" y="184" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">K8s / CI</text>
+    <text x="72" y="38" class="mono" font-size="10" letter-spacing="1.4" fill="#64748B">04 / CLOUD &amp; DATA</text>
+    <text x="72" y="56" class="sans" font-size="17" font-weight="700" fill="#F5F5F7">AWS, Docker &amp; SQL</text>
+    <text x="22" y="96" class="sans" font-size="12.5" fill="#94A3B8">AWS Cloud Services &amp; Deployments</text>
+    <text x="22" y="116" class="sans" font-size="12.5" fill="#94A3B8">Docker Compose • Kubernetes • CI/CD</text>
+    <text x="22" y="136" class="sans" font-size="12.5" fill="#94A3B8">Entity Framework Core • MySQL • Python</text>
+    <rect x="22" y="168" width="60" height="24" rx="12" fill="#0A0F1A" stroke="#253552"/>
+    <text x="52" y="184" text-anchor="middle" class="mono" font-size="10" fill="#38BDF8">AWS</text>
+    <rect x="90" y="168" width="70" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
+    <text x="125" y="184" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">Docker</text>
+    <rect x="168" y="168" width="78" height="24" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
+    <text x="207" y="184" text-anchor="middle" class="mono" font-size="10" fill="#CBD5E1">MySQL / K8s</text>
   </g>
 </svg>
